@@ -1,3 +1,0 @@
-h1. poly-lang
-
-This package contains a deep embedded point-free language with polynomial functors.
